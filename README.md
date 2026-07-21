@@ -53,7 +53,3 @@ python main.py
 * Create a web dashboard
 * Add Telegram notifications
 * Improve job filtering
-
-## Author
-
-PRANAV TYAGI
