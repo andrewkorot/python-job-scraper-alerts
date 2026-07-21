@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+jobs.db
+logs/app.log
+.idea/
+.pytest_cache/

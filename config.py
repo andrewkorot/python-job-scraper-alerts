@@ -1,0 +1,4 @@
+SENDER_EMAIL = "your_email@gmail.com"
+SENDER_PASSWORD = "your_app_password"
+
+RECEIVER_EMAIL = "your_email@gmail.com"
